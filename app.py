@@ -1174,6 +1174,9 @@ if __name__ == "__main__":
 
     port = int(os.environ.get("PORT", 10000))
 
+    print("APP: Reached launch section!", flush=True)
+    print(f"APP: Using port {port}", flush=True)
+
     demo.launch(
         server_name="0.0.0.0",
         server_port=port,
